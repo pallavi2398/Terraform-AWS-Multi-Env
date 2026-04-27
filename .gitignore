@@ -1,0 +1,18 @@
+# Terraform local directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Variable files (may contain secrets)
+*.tfvars
+
+# Private/Public keys
+terra-automate-key
+terra-automate-key.pub
+
+# Lock file 
+.terraform.lock.hcl
+
+.DS_Store
